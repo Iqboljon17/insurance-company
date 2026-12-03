@@ -36,3 +36,4 @@ class CarInsurance(Insurance):
             price = price + 70000
 
         return price
+# hello
